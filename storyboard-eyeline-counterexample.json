@@ -1,1 +1,81 @@
-{"shots":[{"axis_side":"left","people":{"customer":{"eye_y":0.47,"gaze_dir":-1,"gaze_target":"vendor","screen_x":0.68},"vendor":{"eye_y":0.45,"gaze_dir":-1,"gaze_target":"customer","screen_x":0.35}},"shot":1},{"axis_side":"left","people":{"vendor":{"eye_y":0.3,"gaze_dir":1,"gaze_target":"customer","offscreen_side":"right","screen_x":0.4}},"shot":2},{"axis_side":"right","people":{"customer":{"eye_y":0.62,"gaze_dir":1,"gaze_target":"vendor","offscreen_side":"right","screen_x":0.6}},"shot":3},{"axis_side":"right","people":{"customer":{"eye_y":0.5,"gaze_dir":-1,"gaze_target":"camera","screen_x":0.55}},"shot":4},{"axis_side":"right","intentional":[{"reason":"vendor turns the wrong way on purpose when his name is called; comic beat, held half a second","rule":"direction"}],"people":{"vendor":{"eye_y":0.45,"gaze_dir":1,"gaze_target":"offscreen","offscreen_side":"left","screen_x":0.45}},"shot":5}],"title":"Same stall, seeded breaks: 5 breaks + 1 declared note"}
+{
+  "shots": [
+    {
+      "axis_side": "left",
+      "people": {
+        "customer": {
+          "eye_y": 0.47,
+          "gaze_dir": -1,
+          "gaze_target": "vendor",
+          "screen_x": 0.68
+        },
+        "vendor": {
+          "eye_y": 0.45,
+          "gaze_dir": -1,
+          "gaze_target": "customer",
+          "screen_x": 0.35
+        }
+      },
+      "shot": 1
+    },
+    {
+      "axis_side": "left",
+      "people": {
+        "vendor": {
+          "eye_y": 0.3,
+          "gaze_dir": 1,
+          "gaze_target": "customer",
+          "offscreen_side": "right",
+          "screen_x": 0.4
+        }
+      },
+      "shot": 2
+    },
+    {
+      "axis_side": "right",
+      "people": {
+        "customer": {
+          "eye_y": 0.62,
+          "gaze_dir": 1,
+          "gaze_target": "vendor",
+          "offscreen_side": "right",
+          "screen_x": 0.6
+        }
+      },
+      "shot": 3
+    },
+    {
+      "axis_side": "right",
+      "people": {
+        "customer": {
+          "eye_y": 0.5,
+          "gaze_dir": -1,
+          "gaze_target": "camera",
+          "screen_x": 0.55
+        }
+      },
+      "shot": 4
+    },
+    {
+      "axis_side": "right",
+      "intentional": [
+        {
+          "reason": "vendor turns the wrong way on purpose when his name is called; comic beat, held half a second",
+          "rule": "direction",
+          "person": "vendor"
+        }
+      ],
+      "people": {
+        "vendor": {
+          "eye_y": 0.45,
+          "gaze_dir": 1,
+          "gaze_target": "offscreen",
+          "offscreen_side": "left",
+          "screen_x": 0.45
+        }
+      },
+      "shot": 5
+    }
+  ],
+  "title": "Same stall, seeded breaks: 5 breaks + 1 declared note"
+}
