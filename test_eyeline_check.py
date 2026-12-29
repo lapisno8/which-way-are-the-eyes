@@ -58,8 +58,6 @@ class BooneRegressions(unittest.TestCase):
         self.assertIn("B looks at A", breaks[0])
 
 
-if __name__ == "__main__":
-    unittest.main()
 
 
 import json, os, tempfile
@@ -97,3 +95,7 @@ class BadInputRegressions(unittest.TestCase):
         first=two_shot(); second=two_shot(a_x=0.7,b_x=0.3,crossing_shot=True); second['shot']=2
         breaks,notes=check([first,second])
         self.assertEqual(len(breaks),1); self.assertIn('[axis]',breaks[0])
+
+
+if __name__ == "__main__":
+    unittest.main()
